@@ -2,7 +2,7 @@ SUBJECT - Advance Software Engineering
 NAME - Jnana Gayathri Penumetcha
 Class id : 70
 
-1) The api's used are:
+The two REST services used are:
 
 tmsapi and moviedb api
 
