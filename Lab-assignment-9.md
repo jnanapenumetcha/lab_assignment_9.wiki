@@ -2,9 +2,9 @@ SUBJECT - Advance Software Engineering
 NAME - Jnana Gayathri Penumetcha
 Class id : 70
 
-I have tried a mashup of both food and movies which is related to my project.
+I have tried a mashup of both food and movies because it is related to my project.
 
-Created a Private REST service that is Mashup of two public REST services - Foursquare API, Edamam API
+Created a Private REST service that is Mashup of two public REST services - **Foursquare API, Edamam API**
 
 While there are plenty of fields in each API, I had collected only data of fields name and address from Foursquare API and recipe from Edamam API.
 
@@ -36,7 +36,7 @@ The JSON data collected is formated and clearly visualized as follows:
 
 Now, I have tried with 
 
-**tmsapi and moviedb api**
+**Tmsapi and Moviedb api**
 
 I have chosen so, as it is related to my project.
 
