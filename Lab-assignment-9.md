@@ -2,6 +2,7 @@ SUBJECT - Advance Software Engineering
 NAME - Jnana Gayathri Penumetcha
 Class id : 70
 
+I have tried a mashup of both food and movies which is related to my project.
 
 Created a Private REST service that is Mashup of two public REST services - Foursquare API, Edamam API
 
@@ -16,16 +17,37 @@ Now, by calling this private API, we can reduce complexity and increase efficien
 Below image shows the JSON data which has fields - venues and recipe obtained from two Rest services respectively.
 The two REST services used are:
 
+![](https://github.com/jnanapenumetcha/lab_assignment_9/blob/master/Documentation/Image1.PNG)
+
+![](https://github.com/jnanapenumetcha/lab_assignment_9/blob/master/Documentation/Image2.PNG)
+
+![](https://github.com/jnanapenumetcha/lab_assignment_9/blob/master/Documentation/Image3.PNG)
+
+![](https://github.com/jnanapenumetcha/lab_assignment_9/blob/master/Documentation/Image4.PNG)
+
+![](https://github.com/jnanapenumetcha/lab_assignment_9/blob/master/Documentation/Image5.PNG)
+
+![](https://github.com/jnanapenumetcha/lab_assignment_9/blob/master/Documentation/Image6.PNG)
+
 The JSON data collected is formated and clearly visualized as follows:
 
-tmsapi and moviedb api
+![](https://github.com/jnanapenumetcha/lab_assignment_9/blob/master/Documentation/Image7.PNG)
 
-I have chosen so  as it is related to my project.
+
+Now, I have tried with 
+
+**tmsapi and moviedb api**
+
+I have chosen so, as it is related to my project.
 
 Below are some required screenshots of the application and it's response.
+
+![](https://github.com/jnanapenumetcha/lab_assignment_9/blob/master/Documentation/ui.jpeg)
 
 ![](https://github.com/jnanapenumetcha/lab_assignment_9/blob/master/Documentation/node_sceenshots%20(1).jpeg)
 
 ![](https://github.com/jnanapenumetcha/lab_assignment_9/blob/master/Documentation/node_sceenshots%20(2).jpeg)
 
 ![](https://github.com/jnanapenumetcha/lab_assignment_9/blob/master/Documentation/ss.jpeg)
+
+![](https://github.com/jnanapenumetcha/lab_assignment_9/blob/master/Documentation/1%20(2).jpeg)
